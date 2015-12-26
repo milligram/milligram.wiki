@@ -35,19 +35,13 @@ Once downloaded, extract the compressed folder to see the main file in the uncom
 
 ```sh
 milligram/
-├── .gitignore
-├── bower.json
-├── component.json
 ├── demo/
+│   └── index.html
 ├── dist/
 │   ├── milligram.css
 │   └── milligram.min.css
-├── gruntfile.js
 ├── license
-├── package.json
-├── readme.md
-├── sass/
-└── test/
+└── readme.md
 ```
 
 **Usage**
