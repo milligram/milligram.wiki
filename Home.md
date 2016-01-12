@@ -3,7 +3,7 @@
 | A minimalist CSS framework.
 
 
-## Why it's awesome
+## Why it's awesome?
 
 Milligram provides a minimal setup of styles for a fast and clean starting point. Just it! **Only 2kb gzipped!** It's not about a UI framework. Specially designed for better performance and higher productivity with fewer properties to reset resulting in cleaner code. Hope you enjoy!
 
@@ -46,7 +46,7 @@ milligram/
 
 **Usage**
 
-First, use any method mentioned above to download Milligram. Then, just add these tags in the head. Milligram is also available via [CDN](#).
+First, use any method mentioned above to download Milligram. Then, just add these tags in the head. Milligram is also available via [CDN](https://cdnjs.com/libraries/milligram/).
 
 ```html
 <!-- Google Fonts -->
@@ -72,7 +72,7 @@ CSS3 introduces a few new units, including the `rem` unit, which stands for *"ro
 <p>The base type is 1.6rem (16px) over 1.6 line height (24px)</p>
 
 <!-- Other elements to text markup -->
-<a>Archor</a>
+<a>Anchor</a>
 <em>Emphasis</em>
 <small>Small</small>
 <strong>Strong</strong>
@@ -127,15 +127,9 @@ See more examples of **buttons** [here](http://milligram.github.io/buttons.html)
 
 ## Lists
 
-The List is a very versatile and common way to display items. Milligram has three types of lists: The unordered list use `<ol>` element will be marked with a outline circles, the ordered list use `<ul>` element and your items will be marked with numbers, the description list use `<dl>` element and your items will not be marking, only spacings.
+The List is a very versatile and common way to display items. Milligram has three types of lists: The unordered list use `<ul>` element will be marked with a outline circles, the ordered list use `<ol>` element and your items will be marked with numbers, the description list use `<dl>` element and your items will not be marking, only spacings.
 
 ```html
-<!-- Description list -->
-<dl>
-  <dt>Description list title 1</dt>
-  <dt>Description list title 2</dt>
-</dl>
-
 <!-- Unordered list -->
 <ul>
   <li>Unordered list item 1</li>
@@ -147,6 +141,12 @@ The List is a very versatile and common way to display items. Milligram has thre
   <li>Ordered list item 1</li>
   <li>Ordered list item 2</li>
 </ol>
+
+<!-- Description list -->
+<dl>
+  <dt>Description list title 1</dt>
+  <dt>Description list title 2</dt>
+</dl>
 
 <!-- Easily change any <dl>, <ul> or an <ol> to get clear lists, number lists or outline circles. -->
 ```
@@ -221,7 +221,7 @@ The Grid is a fluid system with a max width of `112.0rem` (1200px), that shrinks
 
 ```html
 <!-- .container is main centered wrapper -->
-<div class="content">
+<div class="container">
 
   <div class="row">
     <div class="column">.column</div>
@@ -395,4 +395,4 @@ Help improve these docs. Open an [issue](https://github.com/milligram/milligram/
 
 ## License
 
-[MIT License](http://cjpatoilo.mit-license.org/) @ CJ Patoilo
+Designed with ♥ by [CJ Patoilo](http://cjpatoilo.com/). Licensed under the [MIT License](http://cjpatoilo.mit-license.org/).
